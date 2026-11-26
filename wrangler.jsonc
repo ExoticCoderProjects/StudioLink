@@ -1,0 +1,20 @@
+{
+    "$schema": "node_modules/wrangler/config-schema.json",
+    "name": "studiolink",
+    "main": "src/index.js",
+    "compatibility_date": "2026-11-26",
+    "durable_objects": {
+        "bindings": [
+            {
+                "name": "STUDIOLINK_DO",
+                "class_name": "StudioLinkCoordinator"
+            }
+        ]
+    },
+    "exports": {
+        "StudioLinkCoordinator": {
+            "type": "durable-object",
+            "storage": "sqlite"
+        }
+    }
+}
